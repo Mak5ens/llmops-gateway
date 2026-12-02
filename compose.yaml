@@ -93,7 +93,7 @@ services:
   # and its CI run anywhere. compose.gpu.yaml swaps in bge-reranker-v2-m3 on an NVIDIA GPU, the model of the cluster.
   # The first start downloads the model (470 MB) into the volume.
   reranker:
-    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.9.4
+    image: ghcr.io/huggingface/text-embeddings-inference:cpu-1.10.1
     command:
       - --model-id=cross-encoder/mmarco-mMiniLMv2-L12-H384-v1
       - --revision=1427fd652930e4ba29e8149678df786c240d8825
